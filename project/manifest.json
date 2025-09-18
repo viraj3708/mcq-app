@@ -1,0 +1,32 @@
+{
+  "name": "EduMCQ Smart Learning Platform",
+  "short_name": "EduMCQ",
+  "description": "Smart MCQ learning platform for students from Class 1-10",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/667eea/white?text=📚",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/667eea/white?text=📚",
+      "sizes": "512x512", 
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "screenshots": [
+    {
+      "src": "https://via.placeholder.com/540x720/667eea/white?text=EduMCQ+App",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ]
+}
